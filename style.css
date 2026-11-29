@@ -315,6 +315,17 @@ button:focus-visible {
   font-size: 0.85em;
 }
 
+.hero-partner-note {
+  margin-block-start: 4px;
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.hero-partner-note strong {
+  color: var(--primary-deep);
+}
+
 .journey-hero-actions {
   display: flex;
   align-items: center;
